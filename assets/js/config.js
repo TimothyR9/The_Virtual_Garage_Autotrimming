@@ -22,7 +22,7 @@ window.TVG_CONFIG = {
   // Example: "https://YOUR-PROJECT.supabase.co/functions/v1"
   functionsUrl: "https://YOUR-PROJECT.supabase.co/functions/v1",
   // Paste the deployed Google Apps Script Web App URL here after setup.
-  quoteEmailWebAppUrl: "https://script.google.com/macros/s/AKfycbyUxP0rqieu1zYrPaDTrrGDFA3-vKDt6Txhx-9cnV1k7P2TOKZe5_8jv_xowoZLbIqz/exec",
+  quoteEmailWebAppUrl: "https://script.google.com/macros/s/AKfycbxY7DX3lcW7YEmO3NzZ43OI7TZB6ebKR8GDwmpXJ9aTSOzqP3e3loOe5-8Fqvh9AsoP/exec",
   // Gallery images can be added to assets/images/gallery and listed here.
   gallery: [],
   // Used only when the backend is not configured. Demo items are visibly marked.
