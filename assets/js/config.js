@@ -16,11 +16,11 @@ window.TVG_CONFIG = {
   currency: "ZAR",
   bookingDepositCents: 500000,
   supabase: {
-    url: "https://YOUR-PROJECT.supabase.co",
-    anonKey: "YOUR_SUPABASE_ANON_KEY"
+    url: "https://supabase.com/dashboard/project/eomcnjvncwinnsbhqclg",
+    anonKey: "sb_publishable_nVAGyyBt3iDAxdKA0Do3DQ_FdWvR4y5"
   },
   // Example: "https://YOUR-PROJECT.supabase.co/functions/v1"
-  functionsUrl: "https://YOUR-PROJECT.supabase.co/functions/v1",
+  functionsUrl: "https://supabase.com/dashboard/project/eomcnjvncwinnsbhqclg/functions/v1",
   // Paste the deployed Google Apps Script Web App URL here after setup.
   quoteEmailWebAppUrl: "https://script.google.com/macros/s/AKfycbw8JboNgoCHJrv58FtO5chzK1EDtyuIwVUR0VNMvYTVKGhJ16uQpVwp5Pmm2ncIsulH/exec",
   // Gallery images can be added to assets/images/gallery and listed here.
